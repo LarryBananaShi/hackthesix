@@ -2,7 +2,8 @@
 
 A Chrome extension where pop-culture characters (Obama, David Goggins, Tung Tung
 Tung Sahur) guard your distracting sites. Hit a blocked site and a character
-takes over the screen — you either give up, or argue your way past them.
+takes over the screen. Give up and get back to work, or try to give them a reason
+to let you through (it probably won't work)
 
 
 https://www.youtube.com/watch?v=Y7BJ9qtRf2A
